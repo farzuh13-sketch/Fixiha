@@ -1,0 +1,6 @@
+{
+  "name": "Fixiha",
+  "description": "منصة فيكسيها للربط بين الزبائن والحرفيين الموثوقين للصيانة المنزلية في الجزائر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

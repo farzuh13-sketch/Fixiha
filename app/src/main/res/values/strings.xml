@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Fixiha</string>
+    <string name="app_subtitle">فيكسيها • منصة الصيانة المنزلية في الجزائر</string>
+    <string name="tab_login">تسجيل الدخول</string>
+    <string name="tab_register_customer">حساب زبون</string>
+    <string name="tab_register_handyman">حساب حرفي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_orders">طلباتي</string>
+    <string name="nav_messages">الرسائل</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="nav_hm_dashboard">لوحتي</string>
+    <string name="nav_hm_orders">الطلبات</string>
+    <string name="nav_hm_messages">المحادثات</string>
+    <string name="nav_hm_profile">ملفي</string>
+    <string name="nav_admin_stats">الإحصائيات</string>
+    <string name="nav_admin_verify">التوثيق</string>
+    <string name="nav_admin_promos">الكوبونات</string>
+    <string name="nav_admin_warranty">الضمان</string>
+    <string name="nav_dev_monitor">المراقبة</string>
+    <string name="nav_dev_perms">الصلاحيات</string>
+    <string name="nav_dev_platform">المنصة</string>
+    <string name="cd_logo">شعار تطبيق فيكسيها</string>
+    <string name="cd_cloud">إعدادات الربط السحابي</string>
+    <string name="cd_sync">مزامنة البيانات</string>
+    <string name="cd_notifications">الإشعارات</string>
+    <string name="cd_logout">تسجيل الخروج</string>
+    <string name="cd_favorite">إضافة للمفضلة</string>
+    <string name="cd_call">اتصال هاتفي</string>
+    <string name="cd_attach_photo">إرفاق صورة</string>
+    <string name="cd_send_message">إرسال الرسالة</string>
+    <string name="cd_close">إغلاق</string>
+</resources>
